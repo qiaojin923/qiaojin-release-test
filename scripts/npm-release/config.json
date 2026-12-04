@@ -1,0 +1,15 @@
+{
+  "repository": "qiaojin923/npm-oidc-release-lab",
+  "registry": "https://registry.npmjs.org/",
+  "main": "qiaojin-oidc-lab-sdk",
+  "internalPrefix": "@qiaojin/",
+  "distTags": [
+    "latest",
+    "hotfix",
+    "special"
+  ],
+  "packages": [
+    "qiaojin-oidc-lab-sdk",
+    "@qiaojin/oidc-lab-core"
+  ]
+}

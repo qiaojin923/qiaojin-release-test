@@ -1,0 +1,9 @@
+{
+  "name": "npm-oidc-release-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:candidate": "node scripts/build-candidate.mjs",
+    "test": "npm test --prefix scripts/npm-release"
+  }
+}
