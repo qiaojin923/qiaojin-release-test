@@ -1,5 +1,5 @@
-name: Publish demo packages to npm
-run-name: Demo packages ${{ inputs.release_tag }} → ${{ inputs.dist_tag }} (${{ inputs.dry_run && 'dry run' || 'publish' }})
+name: Publish qiaojin release test packages to npm
+run-name: qiaojin release test packages ${{ inputs.release_tag }} → ${{ inputs.dist_tag }} (${{ inputs.dry_run && 'dry run' || 'publish' }})
 on:
   workflow_dispatch:
     inputs:
@@ -23,7 +23,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: demo-npm-publish
+  group: qiaojin-release-test-npm-publish
   cancel-in-progress: false
 jobs:
   preview:
