@@ -2,7 +2,7 @@
   "repository": "qiaojin923/qiaojin-release-test",
   "registry": "https://registry.npmjs.org/",
   "main": "qiaojin-release-test",
-  "internalPrefix": "@qiaojin-release/",
+  "internalPrefix": "@qiaojin/",
   "distTags": [
     "latest",
     "hotfix",
@@ -10,6 +10,6 @@
   ],
   "packages": [
     "qiaojin-release-test",
-    "@qiaojin-release/protocol"
+    "@qiaojin/protocol"
   ]
 }
